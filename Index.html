@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Familjens Ekonomi 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;900&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#09090b;--sf:#18181b;--sf2:#27272a;--bd:#3f3f46;--tx:#fafafa;--tx2:#a1a1aa;--tx3:#71717a;--tx4:#52525b;--ac:#14b8a6;--ac2:#0d9488;--acbg:rgba(20,184,166,.12);--rd:#ef4444;--rdbg:rgba(239,68,68,.12);--am:#f59e0b;--gn:#22c55e;--gnbg:rgba(34,197,94,.12);--r:12px;--rs:8px}
+html{font-size:15px}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--tx);min-height:100dvh;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+h1,h2,h3{font-family:'Playfair Display',serif;font-weight:900}
+input[type=number]{-moz-appearance:textfield}
+input::-webkit-outer-spin-button,input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.app{max-width:480px;margin:0 auto;padding-bottom:80px}
+.hd{position:sticky;top:0;z-index:50;background:rgba(9,9,11,.92);backdrop-filter:blur(16px);border-bottom:1px solid var(--bd);padding:14px 16px 0}
+.ht{text-align:center;margin-bottom:8px}
+.ht small{font-family:'DM Sans',sans-serif;font-size:.62rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ac)}
+.ht h1{font-size:1.12rem;margin-top:2px}
+.qs{display:flex;gap:6px;margin-bottom:8px}
+.qs>div{flex:1;text-align:center}
+.qs label{display:block;font-size:.62rem;color:var(--tx3)}
+.qs span{font-size:.72rem;font-weight:700}
+.tabs{display:flex;gap:3px;background:var(--sf);border-radius:var(--r);padding:3px;margin-bottom:4px}
+.tab{flex:1;padding:8px 0;border:none;border-radius:var(--rs);font-family:'DM Sans',sans-serif;font-size:.8rem;font-weight:600;color:var(--tx3);background:transparent;cursor:pointer;transition:.2s}
+.tab.on{background:var(--sf2);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.ct{padding:16px}
+.cd{background:var(--sf);border:1px solid var(--bd);border-radius:var(--r);padding:14px;margin-bottom:12px}
+.cda{border-color:rgba(20,184,166,.35)}
+.cdr{border-color:rgba(239,68,68,.3)}
+.lb{display:block;font-size:.62rem;font-weight:700;color:var(--tx3);text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.inp{width:100%;padding:9px 12px;border-radius:var(--rs);border:1px solid var(--bd);background:rgba(24,24,27,.8);color:var(--tx);font-family:'DM Sans',sans-serif;font-size:.85rem;outline:none;transition:.2s}
+.inp:focus{border-color:var(--ac);box-shadow:0 0 0 3px rgba(20,184,166,.18)}
+.is{padding:6px 8px;font-size:.78rem;width:96px;text-align:right}
+.ir{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.ir label{flex:1;font-size:.76rem;color:var(--tx2)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bt{display:block;width:100%;padding:11px;border:none;border-radius:var(--rs);font-family:'DM Sans',sans-serif;font-size:.82rem;font-weight:700;cursor:pointer;transition:.15s}
+.bt:active{transform:scale(.98)}
+.bta{background:var(--ac);color:var(--bg)}
+.bto{background:transparent;border:1px solid var(--bd);color:var(--tx2)}
+.bts{padding:6px 14px;width:auto;font-size:.72rem;display:inline-block}
+.btd{background:var(--rdbg);color:var(--rd);border:1px solid rgba(239,68,68,.25)}
+.ac{border-radius:var(--r);border:1px solid var(--bd);overflow:hidden;margin-bottom:5px;background:rgba(24,24,27,.5)}
+.ach{width:100%;display:flex;align-items:center;justify-content:space-between;padding:9px 14px;border:none;background:transparent;color:var(--tx);font-family:'DM Sans',sans-serif;font-size:.82rem;cursor:pointer}
+.ach .am{font-weight:700;font-size:.82rem;color:var(--tx2)}
+.acb{padding:6px 14px 12px;border-top:1px solid rgba(63,63,70,.4)}
+.di{display:flex;align-items:center;justify-content:space-between;background:var(--sf);border:1px solid var(--bd);border-radius:var(--rs);padding:10px 14px;margin-bottom:6px}
+.di .nm{font-weight:600;font-size:.82rem}
+.di .mt{font-size:.7rem;color:var(--tx3)}
+.dr{background:none;border:none;color:var(--tx4);font-size:1.1rem;cursor:pointer;padding:4px;line-height:1}
+.dr:hover{color:var(--rd)}
+.sc{text-align:left;padding:12px;border-radius:var(--r);border:2px solid var(--bd);background:rgba(24,24,27,.4);cursor:pointer;transition:.2s}
+.sc.on{border-color:var(--ac);background:var(--acbg)}
+.sc h4{font-family:'DM Sans',sans-serif;font-weight:700;font-size:.85rem;margin-bottom:2px}
+.sc p{font-size:.7rem;color:var(--tx3);margin-bottom:8px}
+.sc .nu{display:flex;gap:14px;font-size:.75rem}
+.sc .nu span{color:var(--tx2)}
+.sc .nu b{color:var(--tx)}
+.cb{display:flex;align-items:flex-end;gap:1px;height:80px}
+.cbr{flex:1;border-radius:3px 3px 0 0;min-height:2px}
+.cl{display:flex;justify-content:space-between;margin-top:4px;font-size:.62rem;color:var(--tx4)}
+.oi{display:flex;align-items:center;gap:10px;background:rgba(24,24,27,.4);border:1px solid rgba(63,63,70,.3);border-radius:var(--rs);padding:10px 12px;margin-bottom:5px}
+.on2{width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.7rem;font-weight:900;background:var(--sf2);color:var(--tx3);flex-shrink:0}
+.on2.fc{background:var(--ac);color:var(--bg)}
+.oin{flex:1}
+.oin .n{font-weight:600;font-size:.82rem}
+.oin .m{font-size:.7rem;color:var(--tx3)}
+.bg{font-size:.62rem;font-weight:700;padding:2px 8px;border-radius:20px;background:var(--acbg);color:var(--ac)}
+.ms{display:flex;align-items:center;gap:10px;background:rgba(24,24,27,.25);border:1px solid rgba(63,63,70,.2);border-radius:var(--rs);padding:8px 12px;margin-bottom:5px}
+.mi{font-size:1rem;flex-shrink:0}
+.msi{flex:1}
+.msi .t{font-size:.8rem;font-weight:600}
+.msi .d{font-size:.66rem;color:var(--tx3)}
+.msr{font-size:.66rem;color:var(--tx4);text-align:right;max-width:100px}
+.msg{background:rgba(34,197,94,.06);border-color:rgba(34,197,94,.15)}
+.msg .t{color:var(--gn)}
+.tp{display:flex;gap:10px;background:rgba(24,24,27,.25);border:1px solid rgba(63,63,70,.2);border-radius:var(--rs);padding:10px 12px;margin-bottom:5px}
+.ti{font-size:1rem;flex-shrink:0}
+.tp h5{font-family:'DM Sans',sans-serif;font-weight:600;font-size:.8rem;margin-bottom:1px}
+.tp p{font-size:.7rem;color:var(--tx3);line-height:1.45}
+.st{font-family:'DM Sans',sans-serif;font-size:.66rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;color:var(--tx3);margin:18px 0 8px}
+.sg{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-bottom:12px}
+.sb{background:var(--sf);border:1px solid rgba(63,63,70,.3);border-radius:var(--rs);padding:10px;text-align:center}
+.sb label{display:block;font-size:.58rem;text-transform:uppercase;letter-spacing:.05em;color:var(--tx3);margin-bottom:4px}
+.sb .v{font-weight:900;font-size:.95rem}
+.su{text-align:left}
+.su .v{font-size:1.4rem}
+.su .nt{font-size:.7rem;color:var(--tx3);margin-top:4px}
+.to{position:fixed;bottom:90px;left:50%;transform:translateX(-50%);background:var(--sf2);color:var(--tx);padding:10px 20px;border-radius:var(--r);font-size:.8rem;font-weight:600;z-index:100;opacity:0;transition:.3s;pointer-events:none;box-shadow:0 4px 20px rgba(0,0,0,.5)}
+.to.sh{opacity:1}
+.bb{position:fixed;bottom:0;left:0;right:0;background:rgba(9,9,11,.94);backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:8px 16px;z-index:50}
+.bi{max-width:480px;margin:0 auto;display:flex;gap:6px;justify-content:center}
+.hi{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+@keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.fin{animation:fi .3s ease}
+</style>
+</head>
+<body>
+<div class="app" id="app">Laddar...</div>
+<div class="to" id="toast"></div>
+<input type="file" accept=".json" class="hi" id="imp">
+<script>
+var K='familj_ekonomi_2026';
+var IR=[{k:'lon1',l:'Lon - Person 1'},{k:'lon2',l:'Lon - Person 2'},{k:'barnbidrag',l:'Barnbidrag'},{k:'bostadsbidrag',l:'Bostadsbidrag'},{k:'ovrigt_ink',l:'Ovriga inkomster'}];
+var EC=[
+{n:'Boende',i:'#127968',r:[{k:'hyra',l:'Hyra / Bolan',d:12000},{k:'el',l:'El och varme',d:1200},{k:'vatten',l:'Vatten och avlopp',d:400},{k:'forsakring',l:'Hemforsakring',d:300},{k:'internet',l:'Internet och TV',d:500}]},
+{n:'Mat och Hushall',i:'#e67e22',r:[{k:'mat',l:'Matinkop',d:6000},{k:'restaurang',l:'Restaurang och take-away',d:1000},{k:'hygien',l:'Hygien och stad',d:500}]},
+{n:'Transport',i:'#3498db',r:[{k:'bil2',l:'Bil - lan / leasing',d:3500},{k:'bransle',l:'Bransle',d:1200},{k:'kollektivt',l:'Kollektivtrafik',d:600},{k:'parkering',l:'Parkering och avgifter',d:200}]},
+{n:'Barn och Familj',i:'#e74c3c',r:[{k:'barnomsorg',l:'Barnomsorg / skola',d:1500},{k:'klader',l:'Klader och skor',d:800},{k:'aktiviteter',l:'Aktiviteter och hobbies',d:700},{k:'leksaker',l:'Leksaker och bocker',d:300}]},
+{n:'Sparande och Lan',i:'#f1c40f',r:[{k:'buffert',l:'Buffertsparande',d:2000},{k:'pension',l:'Pensionssparande',d:1000},{k:'ovriga_lan',l:'Ovriga lan / amortering',d:500}]},
+{n:'Noje och Ovrigt',i:'#9b59b6',r:[{k:'streaming',l:'Streaming och prenumerationer',d:400},{k:'gym',l:'Gym och halsa',d:600},{k:'semester',l:'Semester och resor',d:1500},{k:'gavor',l:'Gavor och valgorenhet',d:300},{k:'oforutsett',l:'Ovrigt / oforutsett',d:500}]}
+];
+function ds(){var ic={};IR.forEach(function(r){ic[r.k]=0});var ex={};EC.forEach(function(c){c.r.forEach(function(r){ex[r.k]=r.d})});return{inc:ic,exp:ex,debts:[],method:'avalanche',ce:'',tab:'budget',oc:null}}
+var S;try{S=JSON.parse(localStorage.getItem(K))||ds()}catch(e){S=ds()}
+if(!S.tab)S.tab='budget';if(!S.oc)S.oc=null;if(!S.method)S.method='avalanche';if(!S.ce)S.ce='';if(!S.debts)S.debts=[];
+function sv(){try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}}
+function fm(n){return(n==null||isNaN(n))?'0 kr':Math.round(n).toLocaleString('sv-SE')+' kr'}
+function fmo(o){var d=new Date();d.setMonth(d.getMonth()+o);return d.toLocaleDateString('sv-SE',{year:'numeric',month:'short'})}
+function pc(a,b){return b?((a/b)*100).toFixed(1)+'%':'0%'}
+function es(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+var tt;function toast(m){var t=document.getElementById('toast');t.textContent=m;t.classList.add('sh');clearTimeout(tt);tt=setTimeout(function(){t.classList.remove('sh')},2200)}
+function ti(){return IR.reduce(function(s,r){return s+(+S.inc[r.k]||0)},0)}
+function te(){return EC.reduce(function(s,c){return s+c.r.reduce(function(s2,r){return s2+(+S.exp[r.k]||0)},0)},0)}
+function su(){return ti()-te()}
+function td(){return S.debts.reduce(function(s,d){return s+d.amount},0)}
+function tm(){return S.debts.reduce(function(s,d){return s+d.minPay},0)}
+function eb(){return S.ce!==''?+S.ce:Math.max(0,su())}
+function sim(debts,extra,method){
+if(!debts.length||extra<=0)return{months:0,ti:0,tl:[],ms:[]};
+var bl=debts.map(function(d){return{name:d.name,amount:d.amount,rate:d.rate,minPay:d.minPay,bal:d.amount}});
+var tint=0,tl=[],ms=[];
+var tdb=debts.reduce(function(s,d){return s+d.amount},0);
+var mp=[10,25,50,75,90,100];var nm=0;var mo=0;
+while(bl.some(function(b){return b.bal>0.01})&&mo<600){
+mo++;var mi=0;
+bl.forEach(function(b){if(b.bal<=0)return;var i=(b.bal*(b.rate/100))/12;b.bal+=i;mi+=i});
+tint+=mi;
+bl.forEach(function(b){if(b.bal<=0)return;var p=Math.min(b.minPay,b.bal);b.bal-=p});
+var so=bl.filter(function(b){return b.bal>0});
+if(method==='avalanche')so.sort(function(a,b){return b.rate-a.rate});
+else so.sort(function(a,b){return a.bal-b.bal});
+var rem=extra;
+for(var j=0;j<so.length;j++){if(rem<=0||so[j].bal<=0)continue;var p2=Math.min(rem,so[j].bal);so[j].bal-=p2;rem-=p2}
+var tr=bl.reduce(function(s,b){return s+Math.max(0,b.bal)},0);
+var pp=((tdb-tr)/tdb)*100;
+tl.push({month:mo,remaining:tr,pp:pp});
+while(nm<mp.length&&pp>=mp[nm]){ms.push({pct:mp[nm],month:mo,date:fmo(mo)});nm++}
+bl.forEach(function(b){if(b.bal<=0.01&&b.bal!==-999){ms.push({pct:-1,month:mo,date:fmo(mo),dn:b.name});b.bal=-999}})
+}
+return{months:mo,ti:tint,tl:tl,ms:ms}}
+
+function render(){
+sv();var a=document.getElementById('app');var h='';
+h+='<div class="hd"><div class="ht"><small>Familjens Ekonomi 2026</small><h1>Budget + Skuldsanering</h1></div>';
+h+='<div class="qs"><div><label>Inkomst</label><span style="color:var(--ac)">'+fm(ti())+'</span></div>';
+h+='<div><label>Utgifter</label><span style="color:var(--tx2)">'+fm(te())+'</span></div>';
+h+='<div><label>Skuld</label><span style="color:'+(td()>0?'var(--rd)':'var(--tx3)')+'">'+fm(td())+'</span></div></div>';
+h+='<div class="tabs">';
+h+='<button class="tab'+(S.tab==='budget'?' on':'')+'" onclick="stt(\'budget\')">Budget</button>';
+h+='<button class="tab'+(S.tab==='debts'?' on':'')+'" onclick="stt(\'debts\')">Skulder</button>';
+h+='<button class="tab'+(S.tab==='plan'?' on':'')+'" onclick="stt(\'plan\')">Plan</button>';
+h+='</div></div>';
+h+='<div class="ct fin">';
+if(S.tab==='budget')h+=rBudget();
+else if(S.tab==='debts')h+=rDebts();
+else h+=rPlan();
+h+='</div>';
+h+='<div class="bb"><div class="bi">';
+h+='<button class="bt bto bts" onclick="expD()">Exportera</button>';
+h+='<button class="bt bto bts" onclick="document.getElementById(\'imp\').click()">Importera</button>';
+h+='<button class="bt btd bts" onclick="resD()">Nollstall</button>';
+h+='</div></div>';
+a.innerHTML=h}
+
+function rBudget(){
+var h='';
+h+='<div class="st">INKOMSTER</div>';
+IR.forEach(function(r){h+='<div class="ir"><label>'+es(r.l)+'</label><input class="inp is" type="number" value="'+(S.inc[r.k]||'')+'" placeholder="0" onchange="si(\''+r.k+'\',this.value)"></div>'});
+h+='<div class="ir" style="margin-top:8px"><label style="font-weight:700;color:var(--tx2)">TOTAL INKOMST</label><span style="font-weight:900;color:var(--ac);font-size:.88rem">'+fm(ti())+'</span></div>';
+h+='<div class="st" style="margin-top:18px">UTGIFTER (budget/man)</div>';
+EC.forEach(function(cat){
+var ct=cat.r.reduce(function(s,r){return s+(+S.exp[r.k]||0)},0);
+var io=S.oc===cat.n;
+h+='<div class="ac"><button class="ach" onclick="tc(\''+es(cat.n)+'\')"><span>'+es(cat.n)+'</span><span class="am">'+fm(ct)+' '+(io?'&#9650;':'&#9660;')+'</span></button>';
+if(io){h+='<div class="acb">';cat.r.forEach(function(r){h+='<div class="ir"><label>'+es(r.l)+'</label><input class="inp is" type="number" value="'+(S.exp[r.k]||'')+'" onchange="se(\''+r.k+'\',this.value)"></div>'});h+='</div>'}
+h+='</div>'});
+h+='<div class="ir" style="margin-top:8px"><label style="font-weight:700;color:var(--tx2)">TOTAL UTGIFTER</label><span style="font-weight:900;color:var(--tx2);font-size:.88rem">'+fm(te())+'</span></div>';
+var s=su();
+h+='<div class="cd '+(s>=0?'cda':'cdr')+' su" style="margin-top:14px"><div class="lb">Overskott / Underskott</div>';
+h+='<div class="v" style="color:'+(s>=0?'var(--ac)':'var(--rd)')+'">'+fm(s)+'</div>';
+h+='<div class="nt">'+(s>0?'Sparkvot: '+pc(s,ti())+' - detta kan ga till skulder!':s===0?'Tight - allt gar at.':'Underskott! Se over utgifterna.')+'</div></div>';
+return h}
+
+function rDebts(){
+var h='';
+h+='<div class="st">Lagg till skuld</div>';
+h+='<div class="g2" style="margin-bottom:8px">';
+h+='<div style="grid-column:1/-1"><div class="lb">Namn</div><input class="inp" id="dN" placeholder="T.ex. Kreditkort Nordea"></div>';
+h+='<div><div class="lb">Skuld (kr)</div><input class="inp" id="dA" type="number" placeholder="50000"></div>';
+h+='<div><div class="lb">Ranta (%)</div><input class="inp" id="dR" type="number" step="0.1" placeholder="19.5"></div>';
+h+='<div style="grid-column:1/-1"><div class="lb">Minimibetalning/man (kr)</div><input class="inp" id="dM" type="number" placeholder="1500"></div>';
+h+='</div>';
+h+='<button class="bt bta" onclick="ad()">+ Lagg till skuld</button>';
+if(S.debts.length){
+h+='<div class="st" style="margin-top:14px">Dina skulder</div>';
+S.debts.forEach(function(d,i){
+h+='<div class="di"><div><div class="nm">'+es(d.name)+'</div><div class="mt">'+fm(d.amount)+' | '+d.rate+'% | min '+fm(d.minPay)+'/man</div></div>';
+h+='<button class="dr" onclick="rd('+i+')">X</button></div>'});
+h+='<div class="ir" style="margin-top:6px"><label style="font-weight:700;color:var(--tx2)">TOTAL SKULD</label><span style="font-weight:900;color:var(--rd);font-size:.88rem">'+fm(td())+'</span></div>'}
+return h}
+
+function rPlan(){
+var h='';
+if(!S.debts.length)return'<div style="text-align:center;padding:60px 0"><div style="font-size:2rem;margin-bottom:10px">Ingen skuld inlagd</div><div style="color:var(--tx3);font-size:.85rem">Lagg till skulder i Skulder-fliken forst!</div></div>';
+var ex=eb();var tmi=tm();
+var av=sim(S.debts,ex,'avalanche');var sn=sim(S.debts,ex,'snowball');
+var res=S.method==='avalanche'?av:sn;
+var ord=S.debts.slice().sort(function(a,b){return S.method==='avalanche'?b.rate-a.rate:a.amount-b.amount});
+var tdb=td();var sav=Math.abs(sn.ti-av.ti);
+h+='<div class="cd cda"><div class="lb">Extra till skulder / man</div>';
+h+='<div style="display:flex;align-items:center;gap:12px"><div style="flex:1">';
+h+='<input class="inp" type="number" value="'+S.ce+'" placeholder="'+(su()>0?Math.round(su())+' (fran budget)':'0')+'" onchange="sce(this.value)">';
+h+='<div style="font-size:.66rem;color:var(--tx4);margin-top:4px">'+(su()>0?'Budgetoverskott: '+fm(su()):'Fyll i budgeten for automatisk berakning')+'</div></div>';
+h+='<div style="text-align:right"><div style="font-size:.62rem;color:var(--tx3)">Totalt/man</div><div style="font-size:1.15rem;font-weight:900;color:var(--ac)">'+fm(tmi+ex)+'</div></div></div></div>';
+h+='<div class="g2" style="margin-bottom:8px">';
+[{k:'avalanche',l:'Lavin (hogst ranta)',de:'Sparar mest pengar',re:av},{k:'snowball',l:'Snoboll (minst skuld)',de:'Snabbaste vinsten',re:sn}].forEach(function(s){
+h+='<div class="sc'+(S.method===s.k?' on':'')+'" onclick="sm(\''+s.k+'\')"><h4>'+s.l+'</h4><p>'+s.de+'</p>';
+h+='<div class="nu"><span>Man: <b>'+s.re.months+'</b></span><span>Ranta: <b>'+fm(s.re.ti)+'</b></span></div></div>'});
+h+='</div>';
+if(sav>100)h+='<div style="text-align:center;font-size:.7rem;color:var(--tx3);margin-bottom:12px">Skillnad: <span style="color:var(--ac);font-weight:700">'+fm(sav)+'</span></div>';
+h+='<div class="sg">';
+[{l:'Total skuld',v:fm(tdb),c:'var(--tx)'},{l:'Skuldfri',v:fmo(res.months),c:'var(--ac)'},{l:'Ranta att betala',v:fm(res.ti),c:'var(--rd)'}].forEach(function(c){
+h+='<div class="sb"><label>'+c.l+'</label><div class="v" style="color:'+c.c+'">'+c.v+'</div></div>'});
+h+='</div>';
+if(res.tl.length){var st2=Math.max(1,Math.floor(res.months/28));
+var bars=res.tl.filter(function(_,i){return i%st2===0||i===res.months-1});
+h+='<div class="cd"><div class="lb">Skuld over tid</div><div class="cb">';
+bars.forEach(function(d){var hp=Math.max(2,(d.remaining/tdb)*100);
+var co=d.pp>75?'var(--ac)':d.pp>50?'var(--am)':'#f97316';
+h+='<div class="cbr" style="height:'+hp+'%;background:'+co+';opacity:.8"></div>'});
+h+='</div><div class="cl"><span>Idag</span><span>'+fmo(res.months)+'</span></div></div>'}
+h+='<div class="st">Betalningsordning</div>';
+ord.forEach(function(d,i){
+h+='<div class="oi"><div class="on2'+(i===0?' fc':'')+'">'+String(i+1)+'</div><div class="oin"><div class="n">'+es(d.name)+'</div><div class="m">'+fm(d.amount)+' | '+d.rate+'%</div></div>'+(i===0?'<span class="bg">FOKUS</span>':'')+'</div>'});
+h+='<div class="cd cda" style="margin-top:14px"><div class="lb" style="color:var(--ac)">AUTOPILOT - MANADSSYSTEM</div>';
+['Autogiro minimibetalningar = '+fm(tmi),'Extra '+fm(ex)+' mot '+(ord[0]?ord[0].name:'skuld 1'),'Nar skuld 1 klar - flytta allt till nasta','Uppdatera budgeten varje manad'].forEach(function(t,i){
+h+='<div style="display:flex;gap:8px;margin-top:6px;font-size:.8rem;color:var(--tx2)"><span style="color:var(--tx4);font-family:monospace;font-size:.68rem">'+String(i+1).padStart(2,'0')+'</span><span>'+t+'</span></div>'});
+h+='</div>';
+var msp=res.ms.filter(function(m){return m.pct>0});
+var msd=res.ms.filter(function(m){return m.pct===-1});
+if(msp.length){h+='<div class="st">MILSTOLPAR</div>';
+var rw={10:'Unna dig nat smatt',25:'Middag ute!',50:'Halvvags - fira!',75:'Slutspurt!',90:'Nastan dar...',100:'SKULDFRI!'};
+msp.forEach(function(m){
+h+='<div class="ms"><div class="mi">&#9733;</div><div class="msi"><div class="t">'+m.pct+'% avbetalt!</div><div class="d">Manad '+m.month+' | '+m.date+'</div></div><div class="msr">'+(rw[m.pct]||'')+'</div></div>'});
+msd.forEach(function(m){
+h+='<div class="ms msg"><div class="mi">&#10003;</div><div class="msi"><div class="t">'+es(m.dn)+' - klar!</div><div class="d">Manad '+m.month+' | '+m.date+'</div></div></div>'})}
+h+='<div class="st">MOMENTUM-TIPS</div>';
+[{i:'&#9742;',t:'Autopilot',p:'Satt autogiro: minimibetalningar + extra mot skuld 1.'},{i:'&#9776;',t:'Manadskoll',p:'Forsta sondagen varje manad: uppdatera budgeten, fira framsteg.'},{i:'&#10052;',t:'Rantekylare',p:'Ring och forhandla rantan minst 1 gang/ar.'},{i:'&#9889;',t:'Motivationsdipp?',p:'Jamfor saldo med dag 1. Progressen ar permanent.'},{i:'&#9733;',t:'Extrainkomst = turbo',p:'Bonus, skatteaterbaring? Direkt mot skuld 1.'}].forEach(function(t){
+h+='<div class="tp"><div class="ti">'+t.i+'</div><div><h5>'+t.t+'</h5><p>'+t.p+'</p></div></div>'});
+return h}
+
+function stt(t){S.tab=t;render()}
+function si(k,v){S.inc[k]=v;render()}
+function se(k,v){S.exp[k]=v;render()}
+function tc(n){S.oc=S.oc===n?null:n;render()}
+function sm(m){S.method=m;render()}
+function sce(v){S.ce=v;render()}
+function ad(){var n=document.getElementById('dN').value.trim();var a=+document.getElementById('dA').value;var r=+document.getElementById('dR').value;var m=+document.getElementById('dM').value;if(!n||!a||isNaN(r)||!m){toast('Fyll i alla falt!');return}S.debts.push({id:Date.now(),name:n,amount:a,rate:r,minPay:m});toast('Skuld tillagd!');render()}
+function rd(i){S.debts.splice(i,1);toast('Skuld borttagen');render()}
+function expD(){var b=new Blob([JSON.stringify(S,null,2)],{type:'application/json'});var u=URL.createObjectURL(b);var a=document.createElement('a');a.href=u;a.download='familj-ekonomi-backup-'+new Date().toISOString().slice(0,10)+'.json';a.click();URL.revokeObjectURL(u);toast('Backup exporterad!')}
+document.getElementById('imp').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(ev){try{var d=JSON.parse(ev.target.result);if(d.inc&&d.exp){Object.assign(S,d);sv();toast('Data importerad!');render()}else{toast('Ogiltig fil!')}}catch(err){toast('Kunde inte lasa filen')}};r.readAsText(f);e.target.value=''});
+function resD(){if(confirm('Ar du saker? All data nollstalls.')){Object.assign(S,ds());sv();toast('Data nollstalld');render()}}
+render();
+try{localStorage.setItem('_t','1');localStorage.removeItem('_t')}catch(e){toast('localStorage blockerad - data sparas inte mellan besok')}
+</script>
+</body>
+</html>
